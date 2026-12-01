@@ -1,5 +1,5 @@
 # Nathan_Cual_Capstone_Group_1
-Team Members: Alec, Dustin Billones, Erika, Nathan Cual
+Team Members: Alec Paule, Dustin Billones, Erika Dela Cruz, Nathan Cual
 
 Project Name
 BuildWise: Residual Cost & Schedule Estimator
