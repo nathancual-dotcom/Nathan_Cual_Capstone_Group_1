@@ -1,6 +1,5 @@
 # Nathan_Cual_Capstone_Group_1
-
-Team Members
+Team Members:
 Alec
 Billones, Dustin
 Erika
